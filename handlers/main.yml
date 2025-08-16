@@ -1,0 +1,7 @@
+---
+# handlers file for new_role
+
+- name: Restarting httpd service
+  ansible.builtin.service:
+    name: httpd
+    state: restarted

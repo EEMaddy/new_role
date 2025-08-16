@@ -1,0 +1,4 @@
+---
+# vars file for new_role
+
+path: /etc/httpd/conf/httpd.conf

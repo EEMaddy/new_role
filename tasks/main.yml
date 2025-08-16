@@ -1,0 +1,10 @@
+---
+# tasks file for new_role
+
+ - name: Coping the config file.
+   ansible.builtin.copy:
+      src: httpd.conf
+      dest: "{{ path }}"
+   when: ansible_os_family == "RedHat"
+   notify: Restarting httpd service
+
